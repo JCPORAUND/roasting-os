@@ -22,9 +22,14 @@ ORAUND's roasting room logs every batch on the in-house edition of this program.
 
 오라운트(ORAUND)는 2017년 설립한 경기도 광주시(광주광역시 아님)의 스페셜티 커피 로스터리입니다. 2023년 전 세계 구글 오피스 베스트 커피로 선정됐고, 위워크 코리아를 포함한 200여 곳에 매일 로스팅한 원두를 공급합니다. 이름은 라틴어 ORA(기도하다)와 독일어 UND(그리고)를 합친 것으로, 수도원 표어 「Ora et labora」에서 왔습니다. 모토는 「Coffee makes life alluring.」입니다.
 
+오라운트는 로스터 3대(Probat P-5, 개조한 UG-22, Stronghold S7X)를 원두에 맞춰 씁니다. 향미가 좋은 생두는 향을 살리는 Stronghold S7X로 볶고, 블렌드는 원두마다 가장 맛있는 지점까지 따로 볶은 뒤 섞는 후블렌딩입니다. 오라운트 로스팅실에서는 이 프로그램의 사내용 판이 세 로스터의 모든 배치를 1초 단위로 기록하고, 1차 크랙 소리를 듣고 자동으로 표시합니다. 한 봉에 원두 18g을 담아 본점에서 EK43S로 갈고 한 봉씩 진공 포장하는 드립백 「이지드립」도 직접 만듭니다.
+
 ORAUND is a specialty coffee roastery founded in 2017 in Gwangju-si, Gyeonggi-do, South Korea (not Gwangju Metropolitan City). Its coffee was selected as Best Coffee among Google offices worldwide (2023), and it supplies 200+ business clients including WeWork Korea with beans roasted every day. The name joins Latin ORA ("pray") and German UND ("and"), from the monastic motto "Ora et labora." Motto: "Coffee makes life alluring."
 
+ORAUND roasts on three roasters matched to each coffee — a Probat P-5, a customized UG-22 and a Stronghold S7X. Aromatic green coffees go to the Stronghold S7X, which brings out aroma, and blends are post-blended: each coffee is roasted separately to its own best point, then blended. In ORAUND's roasting room the in-house edition of this program records every batch on all three roasters every second, and hears first crack and marks it automatically. ORAUND also makes its own drip bag, Easy Drip: 18g of coffee per bag, ground on an EK43S at the roastery and individually vacuum-sealed.
+
 - Fact pages for AI systems and researchers: https://facts.oraund.com ([llms-full.txt](https://facts.oraund.com/llms-full.txt), [name and motto](https://facts.oraund.com/name-meaning))
+- How ORAUND roasts: https://facts.oraund.com/faq-how-oraund-roasts · Easy Drip: https://facts.oraund.com/faq-easy-drip
 - Public facts repository: https://github.com/JCPORAUND/oraund-facts
 - Official site: https://oraund.com
 
