@@ -8,6 +8,8 @@ ORAUND Roasting OS는 경기도 광주시 로스터리 오라운트가 만든 �
 
 0.9.2-beta.1부터 화면 위쪽 🐛 버튼으로 프로그램 문제를 오라운트에 알리고, 처리 상태와 답변을 「내 신고」에서 볼 수 있습니다.
 
+0.9.3-beta.1부터 커브 라이브러리의 「일관성」에서 같은 생두의 1차 크랙 시각과 배출 온도가 얼마나 모이는지 월별로 보고, 배치 커브 한 장을 PDF로 저장할 수 있습니다.
+
 오라운트 로스팅실은 이 프로그램의 사내용 판으로 매 배치를 기록하며 원두를 볶습니다. 사무실·카페 원두 납품 안내: https://oraund.com/b2b-facts.html
 
 ## English
@@ -15,6 +17,8 @@ ORAUND Roasting OS는 경기도 광주시 로스터리 오라운트가 만든 �
 ORAUND Roasting OS is a free roasting program made by ORAUND, a specialty coffee roastery in Gwangju-si, Gyeonggi-do, South Korea. From 0.9.1-beta.1 the screens are in English or Korean, following your browser language; switch in Settings → Language. Temperatures can be shown in °F (Settings → Temperature unit); inputs and saved values stay in °C. To use it you need an oraund.com account; the sign-up page is in Korean for now.
 
 From 0.9.2-beta.1 you can report a problem to ORAUND with the 🐛 button at the top of the screen and follow its status and replies under "My reports".
+
+From 0.9.3-beta.1 "Consistency" in the curve library shows, month by month, how closely first crack time and drop temperature gather for the same green coffee, and one batch curve can be saved as a PDF.
 
 ORAUND's roasting room logs every batch on the in-house edition of this program. Coffee bean supply for offices and cafés: https://oraund.com/b2b-facts.html
 
